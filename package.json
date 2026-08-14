@@ -1,0 +1,43 @@
+{
+	"name": "pi-modular-cloud",
+	"version": "0.1.0",
+	"description": "Registers Modular Cloud's chat models with pi, discovered from Modular's own catalog instead of a hand-maintained list.",
+	"keywords": [
+		"pi-package",
+		"pi",
+		"modular",
+		"modular-cloud",
+		"llm"
+	],
+	"license": "MIT",
+	"author": "Bill Welense",
+	"homepage": "https://github.com/williamw/pi-modular-cloud",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/williamw/pi-modular-cloud.git"
+	},
+	"type": "module",
+	"files": [
+		"extensions",
+		"src",
+		"docs",
+		"catalog.snapshot.json",
+		"README.md",
+		"LICENSE"
+	],
+	"pi": {
+		"extensions": [
+			"./extensions"
+		]
+	},
+	"scripts": {
+		"test": "node --test test/*.test.ts",
+		"snapshot": "node scripts/snapshot.mjs"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@types/node": "^22.20.1"
+	}
+}
